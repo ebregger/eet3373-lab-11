@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="20.05" TargetName="MainProgram" TargetType="Program" ContainsContext="true" Owner="EET3373" ExportDate="Fri Dec 04 13:38:00 2026" ExportOptions="References DecoratedData Context Dependencies ForceProtectedEncoding AllProjDocTrans">
-<Controller Use="Context" Name="L10CapERB">
+<Controller Use="Context" Name="Program_Demo">
 <DataTypes Use="Context"/>
 <Tags Use="Context">
 <Tag Name="Auto_Run" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write">

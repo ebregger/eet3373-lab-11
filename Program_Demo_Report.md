@@ -1,6 +1,6 @@
-# EET3373 Lab 10 Capstone Report: Program Control Instructions (`MCR`, Subroutines, and `JMP`/`LBL`)
+# EET3373 Lab 11 Capstone Report: Program Control Instructions (`MCR`, Subroutines, and `JMP`/`LBL`)
 
-**Project Name:** `L10CapERB`  
+**Project Name:** `Program_Demo`  
 **Platform:** Allen-Bradley CompactLogix `1769-L23E-QBFC1B` (RSLogix 5000 v20.05) on Amatrol 990-PAB53 Trainer  
 
 ---

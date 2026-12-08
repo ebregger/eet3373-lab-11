@@ -1,13 +1,13 @@
-# EET3373 Lab 10 & Lab 11 — Program Control Instructions (RSLogix 5000 v20.05)
+# EET3373 Lab 11 — Program Control Instructions (RSLogix 5000 v20.05)
 
-PLC ladder logic projects for **Amatrol EET3373 Lab 10 & Lab 11** (*Program Control Instructions*) targeting the **Amatrol 990-PAB53** trainer (**CompactLogix `1769-L23E-QBFC1B`**, Rev `20.11`, **RSLogix 5000 v20.05**).
+PLC ladder logic projects for **Amatrol EET3373 Lab 11** (*Program Control Instructions*) targeting the **Amatrol 990-PAB53** trainer (**CompactLogix `1769-L23E-QBFC1B`**, Rev `20.11`, **RSLogix 5000 v20.05**).
 
 ## Quick Start — Open the `.ACD` Files
 Download or clone this repository and **open the compiled `.ACD` project files directly in RSLogix 5000 v20.05** (`File → Open`), then download to the 990-PAB53 trainer:
 
 - **`L8S5ERB.ACD`** — Skill 5: Conveyor Motor with Alarm & Reset Subroutines (`JSR`)
 - **`L8S6ERB.ACD`** — Skill 6: `JMP` and `LBL` Program Control
-- **`Program_Demo.ACD`** — Lab 10 / Lab 11 Capstone Demo: Automated Batch Packaging Line (`MCR` + Subroutines + `JMP`/`LBL`)
+- **`Program_Demo.ACD`** — Lab 11 Capstone Demo: Automated Batch Packaging Line (`MCR` + Subroutines + `JMP`/`LBL`)
 
 *(Matching `.L5X` XML exports are also included in the repo as readable source/backup copies if you ever need to re-import into a different project.)*
 
@@ -17,8 +17,8 @@ Download or clone this repository and **open the compiled `.ACD` project files d
 | --- | --- | --- | --- |
 | **Skill 5 (`L8S5ERB`)** | `L8S5ERB.ACD` | `L8S5ERB.L5X`, `L8S5ERB_MainProgram.L5X` | `JSR` to `Alarm` & `Alarm_Reset` subroutines; frozen subroutine outputs |
 | **Skill 6 (`L8S6ERB`)** | `L8S6ERB.ACD` | `L8S6ERB.L5X`, `L8S6ERB_MainProgram.L5X` | 5-rung `JMP(JUMP_0)` / `LBL(JUMP_0)` with Controller-scoped `Internal_Coil_0` |
-| **Capstone (`Program_Demo`)** | `Program_Demo.ACD` | `L10CapERB.L5X`, `L10CapERB_MainProgram.L5X` | Combines `MCR` Safety Zone, `JMP`/`LBL` Maintenance Bypass, and 3 `JSR` Subroutines |
-| **Capstone Report** | — | `L10CapERB_Report.md` | Full case scenario, annotated ladder logic diagram, and step-by-step demo script |
+| **Capstone (`Program_Demo`)** | `Program_Demo.ACD` | `Program_Demo.L5X`, `Program_Demo_MainProgram.L5X` | Combines `MCR` Safety Zone, `JMP`/`LBL` Maintenance Bypass, and 3 `JSR` Subroutines |
+| **Capstone Report** | — | `Program_Demo_Report.md` | Full case scenario, annotated ladder logic diagram, and step-by-step demo script |
 
 ---
 
@@ -51,7 +51,7 @@ Download or clone this repository and **open the compiled `.ACD` project files d
    - **`Fault_Alarm`:** Latches `Fault_Latched` when `SS2` closes and runs a dual-timer **1 Hz (0.5 s ON / 0.5 s OFF) flashing beacon** (`Flash_Off_Tmr` / `Flash_On_Tmr`) alongside the steady Bell (`DO0`).
    - **`System_Reset`:** Runs only in Maintenance Mode (`SS1 = 1`) with overload cleared (`SS2 = 0`) when pressing `PB1` during a fault or completed batch. Clears `Fault_Latched`, resets `Batch_Counter` and all timers, and sets `Reset_Block` so the motor cannot jog until `PB1` is released.
 
-See [`L10CapERB_Report.md`](L10CapERB_Report.md) for the complete annotated ladder logic diagrams and live demonstration script.
+See [`Program_Demo_Report.md`](Program_Demo_Report.md) for the complete annotated ladder logic diagrams and live demonstration script.
 
 ---
 
