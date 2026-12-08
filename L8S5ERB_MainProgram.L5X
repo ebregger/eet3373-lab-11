@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="20.05" TargetName="MainProgram" TargetType="Program" ContainsContext="true" Owner="EET3373" ExportDate="Fri Dec 04 12:55:00 2026" ExportOptions="References DecoratedData Context Dependencies ForceProtectedEncoding AllProjDocTrans">
+<Controller Use="Context" Name="L8S5ERB">
+<DataTypes Use="Context"/>
+<Tags Use="Context"/>
+<Programs Use="Context">
+<Program Use="Target" Name="MainProgram" TestEdits="false" MainRoutineName="MainRoutine" Disabled="false" UseAsFolder="false">
+<Tags/>
+<Routines>
+<Routine Name="MainRoutine" Type="RLL">
+<RLLContent>
+<Rung Number="0" Type="N">
+<Text>
+<![CDATA[XIC(Local:1:I.Data.1)XIO(Local:1:I.Data.4)XIO(Local:2:O.Data.0)XIO(Local:2:O.Data.1)[XIC(Local:1:I.Data.0),XIC(Local:2:O.Data.7)]OTE(Local:2:O.Data.7);]]>
+</Text>
+</Rung>
+<Rung Number="1" Type="N">
+<Text>
+<![CDATA[XIC(Local:1:I.Data.4)JSR(Alarm,0);]]>
+</Text>
+</Rung>
+<Rung Number="2" Type="N">
+<Text>
+<![CDATA[XIO(Local:1:I.Data.4)XIC(Local:1:I.Data.5)JSR(Alarm_Reset,0);]]>
+</Text>
+</Rung>
+</RLLContent>
+</Routine>
+<Routine Name="Alarm" Type="RLL">
+<RLLContent>
+<Rung Number="0" Type="N">
+<Text>
+<![CDATA[XIC(Local:1:I.Data.4)OTE(Local:2:O.Data.0);]]>
+</Text>
+</Rung>
+<Rung Number="1" Type="N">
+<Text>
+<![CDATA[XIC(Local:1:I.Data.4)OTE(Local:2:O.Data.1);]]>
+</Text>
+</Rung>
+</RLLContent>
+</Routine>
+<Routine Name="Alarm_Reset" Type="RLL">
+<RLLContent>
+<Rung Number="0" Type="N">
+<Text>
+<![CDATA[XIO(Local:1:I.Data.5)OTE(Local:2:O.Data.0);]]>
+</Text>
+</Rung>
+<Rung Number="1" Type="N">
+<Text>
+<![CDATA[XIO(Local:1:I.Data.5)OTE(Local:2:O.Data.1);]]>
+</Text>
+</Rung>
+</RLLContent>
+</Routine>
+</Routines>
+</Program>
+</Programs>
+</Controller>
+</RSLogix5000Content>
