@@ -4,12 +4,12 @@ PLC ladder logic projects for **Amatrol EET3373 Lab 10** (*Program Control Instr
 
 ## Contents
 
-| Assignment | Standalone Controller L5X (`File → Open`) | Program Import L5X (`MainTask → Import Program`) | Notes |
-| --- | --- | --- | --- |
-| **Skill 5 (`L8S5ERB`)** — Conveyor Motor with Alarm & Reset Subroutines | `L8S5ERB.L5X` | `L8S5ERB_MainProgram.L5X` | Uses `JSR` to `Alarm` & `Alarm_Reset` subroutines; frozen subroutine outputs |
-| **Skill 6 (`L8S6ERB`)** — `JMP` and `LBL` Program Control | `L8S6ERB.L5X` | `L8S6ERB_MainProgram.L5X` | 5-rung `JMP(JUMP_0)` / `LBL(JUMP_0)` with Controller-scoped `Internal_Coil_0` |
-| **Capstone (`L10CapERB`)** — Automated Batch Packaging Line | `L10CapERB.L5X` | `L10CapERB_MainProgram.L5X` | Combines `MCR` Safety Zone, `JMP`/`LBL` Maintenance Bypass, and 3 `JSR` Subroutines (`Auto_Batch`, `Fault_Alarm`, `System_Reset`) |
-| **Capstone Report** | — | `L10CapERB_Report.md` | Case scenario description, annotated ladder logic diagrams, and live trainer demo script |
+| Assignment | Compiled Project (`.ACD`) | Standalone Controller L5X (`File → Open`) | Program Import L5X (`MainTask → Import Program`) | Notes |
+| --- | --- | --- | --- | --- |
+| **Skill 5 (`L8S5ERB`)** — Conveyor Motor with Alarm & Reset Subroutines | `L8S5ERB.ACD` | `L8S5ERB.L5X` | `L8S5ERB_MainProgram.L5X` | Uses `JSR` to `Alarm` & `Alarm_Reset` subroutines; frozen subroutine outputs |
+| **Skill 6 (`L8S6ERB`)** — `JMP` and `LBL` Program Control | `L8S6ERB.ACD` | `L8S6ERB.L5X` | `L8S6ERB_MainProgram.L5X` | 5-rung `JMP(JUMP_0)` / `LBL(JUMP_0)` with Controller-scoped `Internal_Coil_0` |
+| **Capstone (`L10CapERB` / `Program_Demo`)** — Automated Batch Packaging Line | `Program_Demo.ACD` | `L10CapERB.L5X` | `L10CapERB_MainProgram.L5X` | Combines `MCR` Safety Zone, `JMP`/`LBL` Maintenance Bypass, and 3 `JSR` Subroutines (`Auto_Batch`, `Fault_Alarm`, `System_Reset`) |
+| **Capstone Report** | — | — | `L10CapERB_Report.md` | Case scenario description, annotated ladder logic diagrams, and live trainer demo script |
 
 ## Hardware & Style Conventions
 - **Controller:** `1769-L23E-QBFC1B` (`MajorRev="20"`, `MinorRev="11"`, `SoftwareRevision="20.05"`).
